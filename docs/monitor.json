@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-08 05:00:02 (北京时间)",
+      "rsi": 53.68,
+      "price": 1.249,
+      "market_date": "2026-12-07",
+      "signal": "仓位不动",
+      "buy_threshold": 33.28,
+      "sell_threshold": 71.72,
+      "volatility": 13.05,
+      "notification_decision": "skip",
+      "notification_reason": "信号为仓位不动，且非周三，不发送通知"
+    },
+    {
       "timestamp": "2026-12-05 00:24:05 (北京时间)",
       "rsi": 51.6,
       "price": 1.245,
@@ -345,18 +357,6 @@
       "buy_threshold": 33.12,
       "sell_threshold": 71.88,
       "volatility": 12.62,
-      "notification_decision": "skip",
-      "notification_reason": "信号为仓位不动，且非周三，不发送通知"
-    },
-    {
-      "timestamp": "2026-10-23 20:51:37 (北京时间)",
-      "rsi": 48.69,
-      "price": 1.201,
-      "market_date": "2026-10-23",
-      "signal": "仓位不动",
-      "buy_threshold": 33.06,
-      "sell_threshold": 71.94,
-      "volatility": 12.45,
       "notification_decision": "skip",
       "notification_reason": "信号为仓位不动，且非周三，不发送通知"
     }
