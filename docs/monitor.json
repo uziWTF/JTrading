@@ -1,6 +1,18 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-29 23:57:32 (北京时间)",
+      "rsi": 58.54,
+      "price": 1.259,
+      "market_date": "2026-12-29",
+      "signal": "仓位不动",
+      "buy_threshold": 32.31,
+      "sell_threshold": 72.69,
+      "volatility": 10.4,
+      "notification_decision": "skip",
+      "notification_reason": "信号为仓位不动，且非周三，不发送通知"
+    },
+    {
       "timestamp": "2026-12-29 02:10:21 (北京时间)",
       "rsi": 56.38,
       "price": 1.254,
@@ -347,18 +359,6 @@
       "volatility": 13.01,
       "notification_decision": "send",
       "notification_reason": "周三心跳包，策略正常运行"
-    },
-    {
-      "timestamp": "2026-11-17 01:26:08 (北京时间)",
-      "rsi": 65.09,
-      "price": 1.263,
-      "market_date": "2026-11-16",
-      "signal": "仓位不动",
-      "buy_threshold": 33.37,
-      "sell_threshold": 71.63,
-      "volatility": 13.28,
-      "notification_decision": "skip",
-      "notification_reason": "信号为仓位不动，且非周三，不发送通知"
     }
   ]
 }
